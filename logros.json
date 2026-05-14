@@ -1,0 +1,14 @@
+{
+  "half_life": [
+    { "texto": "Resonancia", "completado": false },
+    { "texto": "Materiales", "completado": false }
+  ],
+  "blue_shift": [
+    { "texto": "Invasion", "completado": false },
+    { "texto": "Escape", "completado": false }
+  ],
+  "opposing_force": [
+    { "texto": "Turno", "completado": false },
+    { "texto": "Pozo", "completado": false }
+  ]
+}

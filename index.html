@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Black Mesa Database</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+    <header class="main-header">
+        <img src="iconos/e16e74a63567ecb44ade5c87002bb1d9.ico" alt="HL1 Logo" class="game-icon">
+        <h1>Half-Life: Black Mesa</h1>
+    </header>
+
+    <body class="theme-orange"> 
+    <div id="errorOverlay" class="error-overlay hidden">
+        <div class="error-box">
+            <h1>ACCESO DENEGADO</h1>
+            <p>Logro no reconocido por el sistema de Black Mesa.</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <nav>
+            <a href="index.html">Half-Life</a> |
+            <a href="blue_shift.html">Blue Shift</a> |
+            <a href="opposing_force.html">Opposing Force</a>
+        </nav>
+
+        <section class="intro-section">
+            <h2>Introducción</h2>
+            <p>
+                Half-Life es un shooter en primera persona que revolucionó la narrativa en los videojuegos.
+                Encarnas a Gordon Freeman, un físico teórico que debe sobrevivir a un experimento fallido
+                en las instalaciones de investigación de Black Mesa.
+            </p>
+            <a href="https://store.steampowered.com/app/70/HalfLife/" target="_blank" class="steam-link">
+                Ver en Steam
+            </a>
+        </section>
+
+        <section class="enemies-section">
+            <h2>Bestiario: Amenazas Identificadas</h2>
+            <div class="enemy-grid">
+                <div class="enemy-card">
+                    <div class="enemy-image-container">
+                        <img src="img/2020-09-04_9.webp" alt="Unidad HECU" class="enemy-img">
+                    </div>
+                    <div class="enemy-info">
+                        <h3>HECU (Marine)</h3>
+                        <p>Unidad de combate especializada enviada para contener la brecha y eliminar testigos.</p>
+                    </div>
+                </div>
+
+                <div class="enemy-card">
+                    <div class="enemy-image-container">
+                        <img src="img/images.jpg" alt="Vortigaunt" class="enemy-img">
+                    </div>
+                    <div class="enemy-info">
+                        <h3>Xenianos</h3>
+                        <p>Especies esclavizadas del mundo fronterizo Xen, teletransportadas tras el incidente.</p>
+                    </div>
+                </div>
+
+                <div class="enemy-card">
+                    <div class="enemy-image-container">
+                        <img src="img/descargar (1).jpg" alt="Shock Trooper" class="enemy-img">
+                    </div>
+                    <div class="enemy-info">
+                        <h3>Black Ops(Soldado Femenino)</h3>
+                        <p>Black Ops son un grupo comando de asesinos enviados poco después de la HECU a eliminar cualquier evidencia de la Cascada de Resonancias..</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="achievements-section">
+            <h1>Logros (Pendientes / Completados)</h1>
+
+            <div class="input-group">
+                <input type="text" id="logroInput" list="logrosSugeridos" placeholder="Escribe un logro oficial...">
+                <button id="addLogroBtn">Asignar Logro</button>
+            </div>
+
+            <datalist id="logrosSugeridos">
+                <option value="Resonancia">
+                <option value="Materiales">
+                <option value="Invasion">
+                <option value="Escape">
+                <option value="Mantenimiento">
+                <option value="Turno">
+                <option value="Pozo">
+            </datalist>
+
+            <div class="filtros-container">
+                <button class="btn-filter active" data-filtro="todos">Todos</button>
+                <button class="btn-filter" data-filtro="pendientes">Pendientes</button>
+                <button class="btn-filter" data-filtro="completados">Completados</button>
+            </div>
+
+            <div id="logrosContainer" class="grid-logros"></div>
+            <p id="contadorLogros" class="contador-blackmesa"></p>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Black Mesa Database - Blue Shift</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="theme-blue"> <div id="errorOverlay" class="error-overlay hidden">
+        <div class="error-box">
+            <h1>ACCESO DENEGADO</h1>
+            <p>Logro no reconocido por el sistema de Black Mesa.</p>
+        </div>
+    </div>
+
+    <header class="main-header">
+        <img src="iconos/60ca0083f9f3c57b8a91c3022d460c55.png" alt="Blue Shift Logo" class="game-icon">
+        <h1>Half-Life: Blue Shift</h1>
+    </header>
+
+    <div class="container">
+        <nav>
+            <a href="index.html">Half-Life</a> | 
+            <a href="blue_shift.html">Blue Shift</a> | 
+            <a href="opposing_force.html">Opposing Force</a>
+        </nav>
+
+        <section class="intro-section">
+            <h2>Introducción</h2>
+            <p>En Blue Shift, un juego creado por Gearbox Software y puesto a la venta por primera vez en 2001 como ampliación para Half-Life, volverás a las instalaciones de investigación de Black Mesa encarnando a Barney Calhoun, el guardia de seguridad que tantas veces le sacó a Gordon las castañas del fuego. </p>
+            <a href="https://store.steampowered.com/app/130/HalfLife_Blue_Shift/" target="_blank" class="steam-link">Ver en Steam</a>
+        </section>
+
+        <section class="enemies-section">
+            <h2>Bestiario: Amenazas en el Sector G</h2>
+            <div class="enemy-grid">
+                <div class="enemy-card">
+                    <div class="enemy-image-container">
+                        <img src="img/2020-09-04_9.webp" alt="Unidad HECU" class="enemy-img">
+                    </div>
+                    <div class="enemy-info">
+                        <h3>HECU (Invasión)</h3>
+                        <p>Los militares tienen órdenes de eliminar a cualquiera que intente escapar de las instalaciones.</p>
+                    </div>
+                </div>
+                <div class="enemy-card">
+                    <div class="enemy-image-container">
+                        <img src="img/images.jpg" alt="Vortigaunt" class="enemy-img">
+                    </div>
+                    <div class="enemy-info">
+                        <h3>Xenianos</h3>
+                        <p>Los Vortigaunts son utilizados como fuerza de choque principal en los pasillos de mantenimiento.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="achievements-section">
+            <h1>Logros (Pendientes / Completados)</h1>
+            <div class="input-group">
+                <input type="text" id="logroInput" list="logrosSugeridos" placeholder="Registrar logro...">
+                <button id="addLogroBtn">Asignar</button>
+            </div>
+
+            <datalist id="logrosSugeridos">
+                <option value="Resonancia">
+                <option value="Materiales">
+                <option value="Invasion">
+                <option value="Escape">
+                <option value="Mantenimiento">
+            </datalist>
+
+            <div class="filtros-container">
+                <button class="btn-filter active" data-filtro="todos">Todos</button>
+                <button class="btn-filter" data-filtro="pendientes">Pendientes</button>
+                <button class="btn-filter" data-filtro="completados">Completados</button>
+            </div>
+
+            <div id="logrosContainer" class="grid-logros"></div>
+            <p id="contadorLogros" class="contador-blackmesa"></p>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Black Mesa Database - Opposing Force</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="theme-green"> <div id="errorOverlay" class="error-overlay hidden">
+        <div class="error-box">
+            <h1>ACCESO DENEGADO</h1>
+            <p>Logro no reconocido por el sistema de Black Mesa.</p>
+        </div>
+    </div>
+
+    <header class="main-header">
+        <img src="iconos/8500107a87fb6519162b221f50d23acf.png" alt="OpFor Logo" class="game-icon">
+        <h1>Half-Life: Opposing Force</h1>
+    </header>
+
+    <div class="container">
+        <nav>
+            <a href="index.html">Half-Life</a> | 
+            <a href="blue_shift.html">Blue Shift</a> | 
+            <a href="opposing_force.html">Opposing Force</a>
+        </nav>
+
+        <section class="intro-section">
+            <h2>Introducción</h2>
+             <p>Vuelve a las instalaciones de investigación de Black Mesa en calidad de especialista militar destinado a eliminar a Gordon Freeman. Vive una historia para un jugador desde un punto de vista totalmente distinto. Bátete con feroces rivales alienígenas y experimenta con armas nuevas.</p>
+            <a href="https://store.steampowered.com/app/50/HalfLife_Opposing_Force/" target="_blank" class="steam-link">Ver en Steam</a>
+        </section>
+
+        <section class="enemies-section">
+            <h2>Bestiario: Amenazas Identificadas</h2>
+            <div class="enemy-grid">
+                <div class="enemy-card">
+                    <div class="enemy-image-container">
+                        <img src="img/images.jpg" alt="Vortigaunt" class="enemy-img">
+                    </div>
+                    <div class="enemy-info">
+                        <h3>Xenianos</h3>
+                        <p>Especies esclavizadas del mundo fronterizo Xen, teletransportadas tras el incidente.</p>
+                    </div>
+                </div>
+                <div class="enemy-card">
+                    <div class="enemy-image-container">
+                        <img src="img/Race_x_info.webp" alt="Shock Trooper" class="enemy-img">
+                    </div>
+                    <div class="enemy-info">
+                        <h3>Raza X (Shock Trooper)</h3>
+                        <p>Criaturas altamente inteligentes capaces de manipular armas biológicas y teletransporte manual.</p>
+                    </div>
+                </div>
+                <div class="enemy-card">
+                    <div class="enemy-image-container">
+                        <img src="img/BC.jpg" alt="Black Ops" class="enemy-img">
+                    </div>
+                    <div class="enemy-info">
+                        <h3>Black Ops(soldado masculino)</h3>
+                        <p>Black Ops son un grupo comando de asesinos enviados poco después de la HECU a eliminar cualquier evidencia de la Cascada de Resonancias.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="achievements-section">
+            <h1>Logros (Pendientes / Completados)</h1>
+            <div class="input-group">
+                <input type="text" id="logroInput" list="logrosSugeridos" placeholder="Registrar logro...">
+                <button id="addLogroBtn">Asignar</button>
+            </div>
+
+            <datalist id="logrosSugeridos">
+                <option value="Turno">
+                <option value="Pozo">
+                <option value="Materiales">
+                <option value="Escape">
+            </datalist>
+
+            <div class="filtros-container">
+                <button class="btn-filter active" data-filtro="todos">Todos</button>
+                <button class="btn-filter" data-filtro="pendientes">Pendientes</button>
+                <button class="btn-filter" data-filtro="completados">Completados</button>
+            </div>
+
+            <div id="logrosContainer" class="grid-logros"></div>
+            <p id="contadorLogros" class="contador-blackmesa"></p>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
